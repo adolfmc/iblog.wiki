@@ -33,4 +33,4 @@ Environment
 Eclipse, Maven, Sonar, Git  
 
 设计模式  
-门面，代理，策略，观察者  
+工厂、观察者、单件、门面(Facade)、组合、策略、适配器 、迭代器  
