@@ -33,5 +33,5 @@ Environment
 Eclipse, Maven, Sonar, Git  
 
 设计模式  
-工厂、观察者、单件、门面(Facade)、组合、策略、适配器 、迭代器
+工厂、观察者、单件、门面(Facade)、组合、策略、适配器 、迭代器  
 抽象工厂模式解决了ORM的多数据库兼容问题    
