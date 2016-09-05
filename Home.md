@@ -39,4 +39,4 @@ Eclipse, Maven, Sonar, Git
 
 [状态模式](https://github.com/adolfmc/iblog/wiki/%E7%8A%B6%E6%80%81%E6%A8%A1%E5%BC%8F):业务逻辑中存在多种状态，比如物流系统中一件商品有预订、进货、库存、出货、断货、报废等状态，如何处理这复杂的多重判断   
 
-:平常一直在使用的foreach（）语句，其实就是 迭代器模式（Iterator Pattern）的应用    
+[迭代器模式](https://github.com/adolfmc/iblog/wiki/%E8%BF%AD%E4%BB%A3%E5%99%A8%E6%A8%A1%E5%BC%8F):平常一直在使用的foreach（）语句，其实就是 迭代器模式（Iterator Pattern）的应用    
